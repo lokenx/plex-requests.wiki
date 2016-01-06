@@ -2,7 +2,7 @@
 
 **Summary**
 
-Authenticate with valid Plex credentials or the admin user to get a valid JWT to use with all other endpoints.
+Authenticate with valid Plex credentials to get a valid JWT to use with all other endpoints. Valid credentials are those of the admin user of the Plex Media Server, or friends they have shared Libraries with.
 
 **Parameters**
 
@@ -20,6 +20,6 @@ Authorization: Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ==
     "data": {
         "token": ggfehghxjjdh81dogwrzkvh7bdtef6h919e0g4dq
     },
-    "meta":       ...
+    "meta": {}
 }
 ```
