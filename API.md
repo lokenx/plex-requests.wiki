@@ -8,10 +8,22 @@ All requests to secured end points requires a valid JSON Web Token (JWT) to auth
 
 ## Content Type
 
-All GET requests return JSON encoded responses, following the below format:
+All requests return JSON encoded responses, following the below format:
 
 ```
-TODO
+// Valid response structure:
+{
+    "statusCode": ...,
+    "data":       ...,
+    "meta":       ...
+}
+
+// Error response structure:
+{
+    "statusCode": ...,
+    "error":      ...,
+    "message":    ...
+}
 ```
 ## Endpoints
 
