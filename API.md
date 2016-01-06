@@ -15,4 +15,4 @@ TODO
 ```
 ## Endpoints
 
-- [[/Login]]
+- [/login](/lokenx/plex-requests/wiki/Login)
