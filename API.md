@@ -6,7 +6,7 @@ All API endpoints are based off of `/api/v1`, so if you access Plex Requests via
 
 All requests to secured end points requires a valid JSON Web Token (JWT) to authenticate against. A token can be obtained by authenticating against the [login](/lokenx/plex-requests/wiki/Login) end point. They are valid for 14 days from issue. A new token can be obtained from the [refresh-token]() end point if you have a valid token.
 
-Tokens should be included in Authorization field of the requests Header.
+Tokens should be included in the Authorization field of the requests Header.
 
 ```
 Authorization: "ggfehghxjjdh81dogwrzkvh7bdtef6h919e0g4dq"
