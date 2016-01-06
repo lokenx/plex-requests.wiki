@@ -4,6 +4,15 @@ All API endpoints are based off of `/api/v1`, so if you access Plex Requests via
 
 ## Authentication
 
+All requests to secured end points requires a valid JSON Web Token (JWT) to authenticate against. A token can be obtained by authenticating against the login end point.
+
 ## Content Type
 
+All GET requests return JSON encoded responses, following the below format:
+
+```
+TODO
+```
 ## Endpoints
+
+- [[/login]]
