@@ -18,7 +18,7 @@ Authorization: Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ==
 {
     "statusCode": 200
     "data": {
-        "token": ggfehghxjjdh81dogwrzkvh7bdtef6h919e0g4dq
+        "token": "ggfehghxjjdh81dogwrzkvh7bdtef6h919e0g4dq"
     },
     "meta": {}
 }
