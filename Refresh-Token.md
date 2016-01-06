@@ -1,12 +1,8 @@
-## Method: POST
+### GET: /refresh-token
 
 **Summary**
 
 Authenticate with a valid JWTto get a new token to use with all other endpoints.
-
-**Endpoint**
-
-`/refresh-token`
 
 **Parameters**
 
