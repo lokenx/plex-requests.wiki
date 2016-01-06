@@ -15,5 +15,11 @@ Authorization: Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ==
 **Returned JSON**
 
 ```
-{ token: ggfehghxjjdh81dogwrzkvh7bdtef6h919e0g4dq }
+{
+    "statusCode": 200
+    "data": {
+        token: ggfehghxjjdh81dogwrzkvh7bdtef6h919e0g4dq
+    },
+    "meta":       ...
+}
 ```
