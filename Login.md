@@ -1,4 +1,4 @@
-## POST
+## Method: POST
 
 **Summary**
 
