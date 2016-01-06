@@ -13,7 +13,7 @@ Authenticate with a valid JWTto get a new token to use with all other endpoints.
 HTTP Header Authorization in the standard format:
 
 ```
-Authorization: gsdfhjgferteehgsdfsdfyughjhxjjdh81sfdfsg4
+Authorization: ggfehghxjjdh81dogwrzkvh7bdtef6h919e0g4dq
 ```
 
 **Returned JSON**
@@ -22,7 +22,7 @@ Authorization: gsdfhjgferteehgsdfsdfyughjhxjjdh81sfdfsg4
 {
     "statusCode": 200
     "data": {
-        "token": "ggfehghxjjdh81dogwrzkvh7bdtef6h919e0g4dq"
+        "token": "gsdfhjgferteehgsdfsdfyughjhxjjdh81sfdfsg4"
     },
     "meta": {}
 }
