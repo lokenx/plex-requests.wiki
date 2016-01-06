@@ -1,4 +1,4 @@
-### GET: /refresh-token
+### GET: `/refresh-token`
 
 **Summary**
 
