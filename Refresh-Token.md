@@ -13,7 +13,7 @@ Authenticate with a valid JWTto get a new token to use with all other endpoints.
 HTTP Header Authorization in the standard format:
 
 ```
-Authorization: Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ==
+Authorization: gsdfhjgferteehgsdfsdfyughjhxjjdh81sfdfsg4
 ```
 
 **Returned JSON**
