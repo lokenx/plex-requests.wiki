@@ -34,3 +34,4 @@ All requests return JSON encoded responses, following the below format:
 ## Endpoints
 
 - [/login](/lokenx/plex-requests/wiki/Login)
+- [/refresh-token](/lokenx/plex-requests/wiki/Refresh-Token)
