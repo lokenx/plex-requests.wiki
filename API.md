@@ -15,4 +15,4 @@ TODO
 ```
 ## Endpoints
 
-- [[/login]]
+- [[/Login]]
