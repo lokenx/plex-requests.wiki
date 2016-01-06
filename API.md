@@ -36,4 +36,4 @@ All requests return JSON encoded responses, following the below format:
 - [/login](/lokenx/plex-requests/wiki/Login)
 - [/refresh-token](/lokenx/plex-requests/wiki/Refresh-Token)
 - [/search](/lokenx/plex-requests/wiki/Search)
-- [/search](/lokenx/plex-requests/wiki/Movies)
+- [/movies](/lokenx/plex-requests/wiki/Movies)
