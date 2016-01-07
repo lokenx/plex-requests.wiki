@@ -15,20 +15,24 @@ http://localhost:8000/api/v1/movies?page=2
 **Returned JSON**
 
 ```
-[
-  {
-    "title": "Demo Movie",
-    "tmdb": 223344,
-    "imdb": "tt223344",
-    "released": "2010-11-27T02:34:39.000Z",
-    "user": "plexuser",
-    "downloaded": false,
-    "approved": true,
-    "poster_path": "/",
-    "created": "2016-01-07T01:06:03.860Z",
-    "_id": "V9hCBdxw0fTECjvx"
-  }
-]
+{
+    statusCode: 200,
+    data: [
+        {
+            "title": "Demo Movie",
+            "tmdb": 223344,
+            "imdb": "tt223344",
+            "released": "2010-11-27T02:34:39.000Z",
+            "user": "plexuser",
+            "downloaded": false,
+            "approved": true,
+            "poster_path": "/",
+            "created": "2016-01-07T01:06:03.860Z",
+            "_id": "V9hCBdxw0fTECjvx"
+        }
+    ]
+    meta: {}
+}
 ```
 ### POST: `/movies`
 
