@@ -143,6 +143,40 @@ Movie IMDB ID should be provided in the body, JSON encoded.
 
 **Summary**
 
+Updates a single movie object. All fields can be updated so requires the full object. This requires authenticating with an admin user JWT.
+
 **Parameters**
 
+Movie object should be provided in the body, JSON encoded.
+
+```
+{
+    "release_date": "2008-07-18",
+    "title": "The Dark Knight",
+    "tmdb": 155,
+    "imdb": "tt0468569",
+    "user": "plexuser",
+    "downloaded": true,
+    "approved": true
+    "poster_path": "/1hRoyzDtpgMU7Dz4JF22RANzQO7.jpg"
+}
+```
+
 **Returned JSON**
+
+```
+{
+    "statusCode": 200,
+    "data": {
+        "poster_path": "/1hRoyzDtpgMU7Dz4JF22RANzQO7.jpg",
+        "release_date": "2008-07-18",
+        "title": "The Dark Knight",
+        "tmdb": 155,
+        "imdb": "tt0468569",
+        "user": "plexuser",
+        "downloaded": true,
+        "approved": true
+    },
+    "meta": {}
+}
+```
