@@ -42,26 +42,23 @@ Movie object should be provided in the body, JSON encoded.
 
 ```
 {
-    statusCode: 200,
-    data: {
-        "release_date": "2008-07-18",
-        "title": "The Dark Knight",
-        "tmdb": 155,
-        "imdb": "tt0468569",
-        "user": "plexuser",
-        "downloaded": false,
-        "approved": true
-        "poster_path": "/1hRoyzDtpgMU7Dz4JF22RANzQO7.jpg"
-    },
-    meta: {}
+    "release_date": "2008-07-18",
+    "title": "The Dark Knight",
+    "tmdb": 155,
+    "imdb": "tt0468569",
+    "user": "plexuser",
+    "downloaded": false,
+    "approved": true
+    "poster_path": "/1hRoyzDtpgMU7Dz4JF22RANzQO7.jpg"
 }
 ```
+
 **Returned JSON**
 
 ```
 {
-    statusCode: 200,
-    data: {
+    "statusCode": 200,
+    "data": {
         "poster_path": "/1hRoyzDtpgMU7Dz4JF22RANzQO7.jpg",
         "release_date": "2008-07-18",
         "title": "The Dark Knight",
@@ -71,7 +68,7 @@ Movie object should be provided in the body, JSON encoded.
         "downloaded": false,
         "approved": true
     },
-    meta: {}
+    "meta": {}
 }
 ```
 ### DELETE: `/movies`
