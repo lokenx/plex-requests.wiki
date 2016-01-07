@@ -34,7 +34,7 @@ http://localhost:8000/api/v1/movies?page=2
 
 **Summary**
 
-Add a new movie to Plex Requests.
+Add a new movie to Plex Requests. Will return the saved object on success.
 
 **Parameters**
 
@@ -42,18 +42,38 @@ Movie object should be provided in the body, JSON encoded.
 
 ```
 {
-    "release_date": "2008-07-18",
-    "title": "The Dark Knight",
-    "tmdb": 155,
-    "imdb": "tt0468569",
-    "user": "plexuser",
-    "downloaded": false,
-    "approved": true
-    "poster_path": "/1hRoyzDtpgMU7Dz4JF22RANzQO7.jpg"
+    statusCode: 200,
+    data: {
+        "release_date": "2008-07-18",
+        "title": "The Dark Knight",
+        "tmdb": 155,
+        "imdb": "tt0468569",
+        "user": "plexuser",
+        "downloaded": false,
+        "approved": true
+        "poster_path": "/1hRoyzDtpgMU7Dz4JF22RANzQO7.jpg"
+    },
+    meta: {}
 }
 ```
 **Returned JSON**
 
+```
+{
+    statusCode: 200,
+    data: {
+        "poster_path": "/1hRoyzDtpgMU7Dz4JF22RANzQO7.jpg",
+        "release_date": "2008-07-18",
+        "title": "The Dark Knight",
+        "tmdb": 155,
+        "imdb": "tt0468569",
+        "user": "plexuser",
+        "downloaded": false,
+        "approved": true
+    },
+    meta: {}
+}
+```
 ### DELETE: `/movies`
 
 **Summary**
