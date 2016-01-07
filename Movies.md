@@ -35,6 +35,8 @@ http://localhost:8000/api/v1/movies?page=2
 }
 ```
 
+***
+
 ### GET: `/movies/{id}`
 
 **Summary**
@@ -69,6 +71,8 @@ http://localhost:8000/api/v1/movies/tt12345
     meta: {}
 }
 ```
+
+***
 
 ### POST: `/movies`
 
@@ -111,6 +115,9 @@ Movie object should be provided in the body, JSON encoded.
     "meta": {}
 }
 ```
+
+***
+
 ### DELETE: `/movies`
 
 **Summary**
@@ -139,6 +146,9 @@ Movie IMDB ID should be provided in the body, JSON encoded.
     "meta": {}
 }   
 ```
+
+***
+
 ### PUT: `/movies`
 
 **Summary**
