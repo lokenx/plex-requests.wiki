@@ -20,7 +20,6 @@ http://localhost:8000/api/v1/tv?page=2
     data: [
         {
             "title": "Demo TV Show",
-            "tmdb": 223344,
             "tvdb": "223344",
             "released": "2010-11-27T02:34:39.000Z",
             "user": "plexuser",
@@ -61,7 +60,6 @@ http://localhost:8000/api/v1/tv/12345
     statusCode: 200,
     data: {
         "title": "Demo TV Show",
-        "tmdb": 223344,
         "tvdb": "223344",
         "released": "2010-11-27T02:34:39.000Z",
         "user": "plexuser",
@@ -93,7 +91,6 @@ TV show object should be provided in the body, JSON encoded.
 ```
 {
     "title": "Demo Movie",
-    "tmdb": 223344,
     "tvdb": "223344",
     "released": "2010-11-27T02:34:39.000Z",
     "user": "plexuser",
@@ -115,7 +112,6 @@ TV show object should be provided in the body, JSON encoded.
     "statusCode": 200,
     "data": {
         "title": "Demo Movie",
-        "tmdb": 223344,
         "tvdb": "223344",
         "released": "2010-11-27T02:34:39.000Z",
         "user": "plexuser",
@@ -178,7 +174,6 @@ Movie object should be provided in the body, JSON encoded.
 ```
 {
     "title": "Demo Movie",
-    "tmdb": 223344,
     "tvdb": "223344",
     "released": "2010-11-27T02:34:39.000Z",
     "user": "plexuser",
@@ -200,7 +195,6 @@ Movie object should be provided in the body, JSON encoded.
     "statusCode": 200,
     "data": {
         "title": "Demo Movie",
-        "tmdb": 223344,
         "tvdb": "223344",
         "released": "2010-11-27T02:34:39.000Z",
         "user": "plexuser",
