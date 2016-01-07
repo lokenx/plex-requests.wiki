@@ -115,10 +115,30 @@ Movie object should be provided in the body, JSON encoded.
 
 **Summary**
 
+Removes a movie from Plex Requests. This requires authenticating with an admin user JWT.
+
 **Parameters**
+
+Movie IMDB ID should be provided in the body, JSON encoded.
+
+```
+{
+    "imdb": "tt12345",
+    "title": "Fake Movie Title"
+}
+```
 
 **Returned JSON**
 
+```
+{
+    "statusCode": 200,
+    "data": {
+        "message": "Removed the movie Fake Movie Title"
+    },
+    "meta": {}
+}   
+```
 ### PUT: `/movies`
 
 **Summary**
