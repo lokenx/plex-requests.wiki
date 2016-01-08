@@ -165,26 +165,18 @@ TV show TVDB ID should be provided in the body, JSON encoded.
 
 **Summary**
 
-Updates a single tv show object. All fields can be updated so requires the full object. This requires authenticating with an admin user JWT.
+Updates a single tv show object. All fields can be updated. This requires authenticating with an admin user JWT.
 
 **Parameters**
 
-Movie object should be provided in the body, JSON encoded.
+TV object should be provided in the body, JSON encoded.
 
 ```
 {
-    "title": "Demo Movie",
-    "tvdb": "223344",
-    "released": "2010-11-27T02:34:39.000Z",
-    "user": "plexuser",
     "status": {
         "downloaded": 10,
         "available": 10
-    },
-    "approved": true,
-    "poster_path": "/",
-    "created": "2016-01-07T01:06:03.860Z",
-    "_id": "V9hCBdxw0fTECjvx"
+    }
 }
 ```
 
