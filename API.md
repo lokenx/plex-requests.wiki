@@ -39,3 +39,4 @@ All requests return JSON encoded responses, following the below format:
 - [/movies](/lokenx/plex-requests/wiki/Movies)
 - [/tv](/lokenx/plex-requests/wiki/TV-Shows)
 - [/issues](/lokenx/plex-requests/wiki/Issues)
+- [/users](/lokenx/plex-requests/wiki/Users)
