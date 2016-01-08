@@ -40,3 +40,4 @@ All requests return JSON encoded responses, following the below format:
 - [/tv](/lokenx/plex-requests/wiki/TV-Shows)
 - [/issues](/lokenx/plex-requests/wiki/Issues)
 - [/users](/lokenx/plex-requests/wiki/Users)
+- [/settings](/lokenx/plex-requests/wiki/Settings)
