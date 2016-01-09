@@ -83,6 +83,7 @@ None.
 
 **Returned JSON**
 
+```
 {
     statusCode: 200,
     data: {
@@ -93,6 +94,7 @@ None.
     },
     meta: {}
 }
+```
 
 ***
 
