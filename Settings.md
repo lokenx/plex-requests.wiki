@@ -71,6 +71,31 @@ None.
 
 ***
 
+### GET: `/settings/app`
+
+**Summary**
+
+Returns an object container specific application settings required by the user application.
+
+**Parameters**
+
+None.
+
+**Returned JSON**
+
+{
+    statusCode: 200,
+    data: {
+        "searching": {
+            "movies": true,
+            "tv": true
+        }
+    },
+    meta: {}
+}
+
+***
+
 ### PUT: `/settings`
 
 **Summary**
