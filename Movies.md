@@ -2,15 +2,11 @@
 
 **Summary**
 
-Returns an array of requested movies. Can search for content as well by any field.
+Returns an array of all requested movies.
 
 **Parameters**
 
-Search is supported via URL query parameters.
-
-```
-http://localhost:8000/api/v1/movies?title=demo
-```
+None
 
 **Returned JSON**
 
