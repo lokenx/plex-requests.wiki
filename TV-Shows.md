@@ -2,14 +2,14 @@
 
 **Summary**
 
-Returns an array of requested tv shows. Limited to 10 items per call. Can request more content by passing the `page` URL query.
+Returns an array of requested tv shows. Can search for content as well by any field.
 
 **Parameters**
 
-Pagination is supported via URL query parameters.
+Search is supported via URL query parameters.
 
 ```
-http://localhost:8000/api/v1/tv?page=2
+http://localhost:8000/api/v1/tv?title=demo
 ```
 
 **Returned JSON**
