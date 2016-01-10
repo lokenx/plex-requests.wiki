@@ -39,7 +39,7 @@ An `*` indicates the endpoint hasn't been implemented or isn't complete yet.
 - [/refresh-token](/lokenx/plex-requests/wiki/Refresh-Token)
 - [/search](/lokenx/plex-requests/wiki/Search)
 - [/movies](/lokenx/plex-requests/wiki/Movies)
-- [/tv](/lokenx/plex-requests/wiki/TV-Shows) *
+- [/tv](/lokenx/plex-requests/wiki/TV-Shows)
 - [/issues](/lokenx/plex-requests/wiki/Issues) *
 - [/users](/lokenx/plex-requests/wiki/Users) *
 - [/settings](/lokenx/plex-requests/wiki/Settings) *
