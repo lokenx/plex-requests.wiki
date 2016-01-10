@@ -169,9 +169,12 @@ TV object should be provided in the body, JSON encoded.
 
 ```
 {
-    "status": {
-        "downloaded": 10,
-        "available": 10
+    "tvdb": 223344,
+    "update": {
+        "status": {
+            "downloaded": 10,
+            "available": 10
+        }
     }
 }
 ```
