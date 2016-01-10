@@ -157,7 +157,10 @@ Movie object should be provided in the body, JSON encoded.
 
 ```
 {
-    "downloaded": true
+    "imdb": "tt0468569",
+    "update": {
+        "downloaded": true
+    }
 }
 ```
 
