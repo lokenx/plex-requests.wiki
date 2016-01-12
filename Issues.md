@@ -2,15 +2,11 @@
 
 **Summary**
 
-Returns an array of issues reported for movies and TV shows. Limited to 10 issues per call. Can request more content by passing the `page` URL query.
+Returns an array of issues reported for movies and TV shows.
 
 **Parameters**
 
-Pagination is supported via URL query parameters.
-
-```
-http://localhost:8000/api/v1/issues?page=2
-```
+None
 
 **Returned JSON**
 
@@ -151,7 +147,7 @@ Issue number should be provided in the body, JSON encoded.
 
 **Summary**
 
-Updates a single issue object. All fields can be updated so requires the full object. This requires authenticating with an admin user JWT.
+Updates a single issue object. All fields can be updated. This requires authenticating with an admin user JWT.
 
 **Parameters**
 
@@ -159,14 +155,10 @@ Movie object should be provided in the body, JSON encoded.
 
 ```
 {
-    "title": "Sample Issue Title",
-    "message": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-    "user": "plexuser",
-    "season": 1,
-    "episode": 2,
-    "created": "2016-01-07T01:06:03.860Z",
     "number": 23,
-    "resolved": true,
+    "update": {
+        "resolved": true
+    }
 }
 ```
 
