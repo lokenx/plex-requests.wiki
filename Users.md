@@ -27,37 +27,6 @@ None
 
 ***
 
-### GET: `/users/{username}`
-
-**Summary**
-
-Returns an individual user object.
-
-**Parameters**
-
-The `username` query should be an user's username
-
-```
-http://localhost:8000/api/v1/users/plexuser
-```
-
-**Returned JSON**
-
-```
-{
-    statusCode: 200,
-    data: {
-        "username": "plexuser",
-        "email": "user@plex.com",
-        "created": "2016-01-07T01:06:03.860Z",
-        "_id": "V9hCBdxw0fTECjvx"
-    },
-    meta: {}
-}
-```
-
-***
-
 ### DELETE: `/users`
 
 **Summary**
