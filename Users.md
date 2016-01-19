@@ -70,7 +70,9 @@ user object should be provided in the body, JSON encoded.
 ```
 {
     "username": "plexuser",
-    "email": "user@awesome.com"
+    "update": {
+        "email": "user@awesome.com"
+    }
 }
 ```
 
