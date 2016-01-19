@@ -2,15 +2,11 @@
 
 **Summary**
 
-Returns an array of users. Limited to 10 items per call. Can request more content by passing the `page` URL query.
+Returns an array of users.
 
 **Parameters**
 
-Pagination is supported via URL query parameters.
-
-```
-http://localhost:8000/api/v1/users?page=2
-```
+None
 
 **Returned JSON**
 
@@ -96,7 +92,7 @@ The user's username should be provided in the body, JSON encoded.
 
 **Summary**
 
-Updates a single user object. All fields can be updated so requires the full object. This requires authenticating with an admin user JWT.
+Updates a single user object. All fields can be updated. This requires authenticating with an admin user JWT or the use whose object is being updated.
 
 **Parameters**
 
@@ -105,9 +101,7 @@ user object should be provided in the body, JSON encoded.
 ```
 {
     "username": "plexuser",
-    "email": "user@plex.com",
-    "created": "2016-01-07T01:06:03.860Z",
-    "_id": "V9hCBdxw0fTECjvx"
+    "email": "user@awesome.com"
 }
 ```
 
@@ -118,7 +112,7 @@ user object should be provided in the body, JSON encoded.
     "statusCode": 200,
     "data": {
         "username": "plexuser",
-        "email": "user@plex.com",
+        "email": "user@awesome.com",
         "created": "2016-01-07T01:06:03.860Z",
         "_id": "V9hCBdxw0fTECjvx"
     },
