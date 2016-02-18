@@ -87,10 +87,8 @@ None.
 {
     statusCode: 200,
     data: {
-        "searching": {
-            "movies": true,
-            "tv": true
-        }
+        "movies": true,
+        "tv": true
     },
     meta: {}
 }
@@ -106,12 +104,15 @@ Updates application settings. This requires authenticating with an admin user JW
 
 **Parameters**
 
-Settings object should be provided in the body, JSON encoded.
+Settings object should be provided in the body, JSON encoded. You need to provide a full sub section of the settings.
 
 ```
 {
     authentication: {
-        enabled: true;
+        enabled: true,
+        passwordrequired: false,
+        plextoken: "abcd123",
+        blockedusers: []
     }
 }
 ```
