@@ -27,7 +27,7 @@ None
 
 ***
 
-### DELETE: `/users`
+### DELETE: `/users/{user}`
 
 **Summary**
 
@@ -35,13 +35,7 @@ Removes a user from Plex Requests. This requires authenticating with an admin us
 
 **Parameters**
 
-The user's username should be provided in the body, JSON encoded.
-
-```
-{
-    "username": "plexuser"
-}
-```
+None
 
 **Returned JSON**
 
@@ -52,12 +46,12 @@ The user's username should be provided in the body, JSON encoded.
         "message": "Removed the user plexuser"
     },
     "meta": {}
-}  
+}  
 ```
 
 ***
 
-### PUT: `/users`
+### PUT: `/users/{user}`
 
 **Summary**
 
@@ -69,10 +63,7 @@ user object should be provided in the body, JSON encoded.
 
 ```
 {
-    "username": "plexuser",
-    "update": {
-        "email": "user@awesome.com"
-    }
+    "email": "user@awesome.com"
 }
 ```
 
