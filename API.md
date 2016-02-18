@@ -42,4 +42,4 @@ An `*` indicates the endpoint hasn't been implemented or isn't complete yet.
 - [/tv](/lokenx/plex-requests/wiki/TV-Shows)
 - [/issues](/lokenx/plex-requests/wiki/Issues)
 - [/users](/lokenx/plex-requests/wiki/Users)
-- [/settings](/lokenx/plex-requests/wiki/Settings) *
+- [/settings](/lokenx/plex-requests/wiki/Settings)
